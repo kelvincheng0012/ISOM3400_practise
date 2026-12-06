@@ -1,0 +1,13 @@
+student_id,name,major,year,gpa,credits
+20910001,Alice Chan,Finance,3,3.72,92
+20910002,Bob Wong,Computer Engineering,2,3.15,58
+20910003,Charlie Lam,Information Systems,4,3.88,118
+20910004,Diana Ng,Finance,2,3.41,60
+20910005,Ethan Ho,Mechanical Engineering,3,2.85,88
+20910006,Fiona Lau,Marketing,4,3.55,114
+20910007,George Tam,Industrial Engineering,3,3.38,90
+20910008,Hannah Lee,Finance,4,3.91,120
+20910009,Ivan Cheung,Information Systems,2,3.22,55
+20910010,Jenny Poon,Chemical Engineering,1,2.45,28
+20910011,Kevin Yip,Operations Management,3,3.60,91
+20910012,Laura Tse,Electrical Engineering,4,3.49,116

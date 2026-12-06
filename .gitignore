@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.tmp
+user_progress.json
+.DS_Store
+.venv/
+venv/

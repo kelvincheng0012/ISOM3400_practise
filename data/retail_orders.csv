@@ -1,0 +1,19 @@
+order_id,order_date,region,category,product,unit_price,quantity,discount_pct,customer_tier
+ORD-1001,2026-01-05,Hong Kong Island,Laptops,MacBook Air M3,8999,2,5,Gold
+ORD-1002,2026-01-06,Kowloon,Accessories,Logitech MX Master 3S,799,4,0,Silver
+ORD-1003,2026-01-08,New Territories,Monitors,Dell UltraSharp 27,4590,1,10,Gold
+ORD-1004,2026-01-10,Hong Kong Island,Accessories,Keychron K2 Pro,698,3,0,Bronze
+ORD-1005,2026-01-12,Kowloon,Laptops,ThinkPad X1 Carbon,12490,1,5,Gold
+ORD-1006,2026-01-14,New Territories,Accessories,Logitech MX Master 3S,799,2,0,Bronze
+ORD-1007,2026-01-15,Hong Kong Island,Monitors,LG 32UN880,5290,2,10,Gold
+ORD-1008,2026-01-18,Kowloon,Laptops,MacBook Air M3,8999,1,0,Silver
+ORD-1009,2026-01-20,New Territories,Accessories,Keychron K2 Pro,698,5,10,Silver
+ORD-1010,2026-01-22,Hong Kong Island,Accessories,USB-C Hub Pro,380,6,0,Bronze
+ORD-1011,2026-01-25,Kowloon,Monitors,Dell UltraSharp 27,4590,2,5,Gold
+ORD-1012,2026-01-28,New Territories,Laptops,ThinkPad X1 Carbon,12490,1,0,Silver
+ORD-1013,2026-02-01,Hong Kong Island,Accessories,Logitech MX Master 3S,799,3,5,Gold
+ORD-1014,2026-02-03,Kowloon,Monitors,LG 32UN880,5290,1,0,Bronze
+ORD-1015,2026-02-05,New Territories,Laptops,MacBook Air M3,8999,2,10,Gold
+ORD-1016,2026-02-07,Hong Kong Island,Accessories,Keychron K2 Pro,698,2,0,Silver
+ORD-1017,2026-02-10,Kowloon,Accessories,USB-C Hub Pro,380,4,0,Bronze
+ORD-1018,2026-02-12,New Territories,Monitors,Dell UltraSharp 27,4590,1,5,Silver
